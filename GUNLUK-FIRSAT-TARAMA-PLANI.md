@@ -30,6 +30,7 @@
 | **RAW2K** (raw2k.co.uk) | Hasarlı/kurtarılmış araçlar | `/vehicle-auctions` · `/all-cars` · `/vehicle-auctions/day/<gün>` | Günlük ve haftalık müzayedeler; ~260+ araç listede. Hasar kategorisi (Cat S/N) filtreleri var. Yeni başlayan için riskli — tamir bilgisi şart. |
 | **Copart UK** (copart.co.uk) | Sigorta/hasar araçları | `/lotSearchResults` · `/auctionDashboard` | İzleme (watcher) hesabı ücretsiz; teklif için £100/yıl üyelik + kimlik. Bot koruması (Imperva) var — otomatik tarama zor, elle takip gerekebilir. |
 | **Wilsons / BPI / i-bidder** | Devlet-tasfiye araçları, ticari van, ekipman | `wilsonsauctions.com/auctions/vehicle-auctions` · `/lots/car` · `bpiauctions.com/auctions/` · `i-bidder.com/en-gb/for-sale/automotive-and-vehicles` | Wilsons haftada 25+ araç müzayedesi (BK/İrlanda). i-bidder'da TLH gibi haciz/el koyma katalogları çıkar — "seized vehicle" katalogları en az izlenen köşedir. |
+| **Salvage Market** (salvagemarket.co.uk) — *üyelik mevcut* | Hasarlı araç, motosiklet, ticari araç + geri kazanılmış parça eşleştirme | Ana müzayede listesi (7/24, her gün yeni lot) | e2e Total Loss Vehicle Management işletiyor (2009'dan beri, haftada 3.000+ araç). Yıllık abonelikle teklif verilir. Araçlar üye tesislerinde — randevuyla yerinde görülebilir: **kullan**. Trustpilot şikayetleri: hasar gizleyen satıcılar, düzenlenmiş fotoğraflar, beklenmedik depolama ücretleri → açıklamaya değil fotoğrafa/yerinde görüşe güven, teslim süresini geciktirme. |
 
 *(BCA ve Manheim halka kapalı — yalnız motor trade. Bu plana dahil değiller.)*
 
@@ -66,7 +67,8 @@ bir tarama rutini kurulabilir (lotları çekip kriterlere göre süzen ve kısa 
 ```
 johnpyevehicles.co.uk, www.johnpyeauctions.co.uk, www.johnpye.co.uk,
 www.ebay.co.uk, www.raw2k.co.uk, www.copart.co.uk,
-www.wilsonsauctions.com, www.bpiauctions.com, www.i-bidder.com
+www.wilsonsauctions.com, www.bpiauctions.com, www.i-bidder.com,
+www.salvagemarket.co.uk, www.salvagemarket.uk
 ```
 
 **Seçenek B:** Ağ izni açılamıyorsa rutin elle yürütülür: yukarıdaki URL'ler tarayıcıda
